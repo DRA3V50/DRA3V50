@@ -36,6 +36,9 @@ Cybersecurity Engineering • Digital Forensics • Intelligence Analysis • Da
   <a href="https://github.com/DRA3V50/Follow-Audit-Log">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=DRA3V50&repo=Follow-Audit-Log&theme=ocean_dark" />
   </a>
+
+  <a href="https://github.com/DRA3V50/Adversarial-OPSEC">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=DRA3V50&repo=Adversarial-OPSEC&theme=ocean_dark" />
 </p>
 
 ---
